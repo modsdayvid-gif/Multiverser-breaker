@@ -1,0 +1,20 @@
+prefix: '&8[&bBWeclipse&8] '
+settings:
+  min-players: 2
+  max-players: 16
+  countdown-seconds: 30
+  respawn-seconds: 5
+  generator-interval-ticks: 20
+  protect-arena-blocks: true
+  lobby-world: world
+jumpers:
+  default-distance: 20.0
+  default-peak-height: 8.0
+  default-impulse-ticks: 0
+  default-cooldown-ms: 500
+  sound: ENTITY_FIREWORK_ROCKET_LAUNCH
+  particle: CLOUD
+
+bedwars:
+  # Permissão necessária para abrir o seletor manual de mapas nos NPCs.
+  map-selector-permission: bweclipse.vip

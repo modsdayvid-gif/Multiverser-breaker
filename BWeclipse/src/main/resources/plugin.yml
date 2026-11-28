@@ -1,0 +1,39 @@
+name: BWeclipse
+version: 1.6.4
+main: com.frix.bweclipse.BWeclipsePlugin
+api-version: '1.20'
+author: mvp_dayvid
+depend: [packetevents]
+softdepend: [WorldEdit, FastAsyncWorldEdit]
+commands:
+  bw:
+    description: Sistema de Bed Wars BWeclipse
+    aliases: [bedwars, bweclipse]
+  jumper:
+    description: Gerencia áreas de impulso
+    aliases: [jumpers]
+  bwnpc:
+    description: Gerencia NPCs do BWeclipse
+    aliases: [bedwarsnpc, npcbedwars]
+  spectarstaff:
+    description: Staff vanish e observação de partidas
+  trollar:
+    description: Ferramentas de trollagem da staff
+  invee:
+    description: Edita o inventário completo de um jogador
+permissions:
+  bweclipse.admin:
+    default: op
+  bweclipse.play:
+    default: true
+  bweclipse.jumper.admin:
+    default: op
+  bweclipse.jumper.use:
+    default: true
+  bweclipse.npc.admin:
+    default: op
+  bweclipse.staff:
+    default: op
+  bweclipse.vip:
+    description: Permite escolher manualmente o mapa pelo NPC do Bed Wars
+    default: false
